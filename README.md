@@ -15,13 +15,13 @@ Automatic og swap transaction
 
 1. Clone Code
    ```sh
-   git clone https://github.com/jeripangestu/OgSwap.git
+   git clone https://github.com/jerrylabs-tech/OgSwap.git
    ```
 2. Navigate to the project directory:
    ```sh
    cd OgSwap
    ```
-3. Import your private key into `pk.txt` 
+3. Import your private key into `pk.txt`
 4. Install dependencies:
    ```sh
    npm install
@@ -49,4 +49,3 @@ Made with ❤️ by Jeri Tamvan. If you like this project, don't forget to give 
 
 Join Telegram Channel
 [Telegram Channel](https://t.me/diskusiparapemulung)
-
